@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" fill="none">
+  <style>
+    .mono {
+      font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.4px;
+      fill: #475569;
+    }
+    .accent {
+      fill: #0284C7;
+    }
+  </style>
+
+  <defs>
+    <clipPath id="footerClipLight">
+      <rect x="0" y="0" width="900" height="120" rx="14" />
+    </clipPath>
+
+    <linearGradient id="footerWave1Light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.34" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.34" />
+    </linearGradient>
+
+    <linearGradient id="footerWave2Light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#0EA5E9" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.24" />
+    </linearGradient>
+
+    <linearGradient id="crestGlowLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.25" />
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.25" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#footerClipLight)">
+    <!-- Inverted Cyber Wave Layer 1 -->
+    <path fill="url(#footerWave2Light)">
+      <animate
+        attributeName="d"
+        dur="12s"
+        repeatCount="indefinite"
+        values="
+          M0,0 L900,0 L900,46 C760,88 580,26 420,66 C260,104 120,38 0,68 Z;
+          M0,0 L900,0 L900,66 C760,32 580,92 420,52 C260,20 120,84 0,48 Z;
+          M0,0 L900,0 L900,46 C760,88 580,26 420,66 C260,104 120,38 0,68 Z
+        "
+      />
+    </path>
+
+    <!-- Inverted Cyber Wave Layer 2 -->
+    <path fill="url(#footerWave1Light)">
+      <animate
+        attributeName="d"
+        dur="9s"
+        repeatCount="indefinite"
+        values="
+          M0,0 L900,0 L900,38 C720,76 540,18 360,56 C200,90 90,34 0,54 Z;
+          M0,0 L900,0 L900,54 C720,24 540,82 360,44 C200,16 90,72 0,38 Z;
+          M0,0 L900,0 L900,38 C720,76 540,18 360,56 C200,90 90,34 0,54 Z
+        "
+      />
+    </path>
+
+    <!-- Crest Stroke -->
+    <path fill="none" stroke="url(#crestGlowLight)" stroke-width="1.6">
+      <animate
+        attributeName="d"
+        dur="9s"
+        repeatCount="indefinite"
+        values="
+          M900,38 C720,76 540,18 360,56 C200,90 90,34 0,54;
+          M900,54 C720,24 540,82 360,44 C200,16 90,72 0,38;
+          M900,38 C720,76 540,18 360,56 C200,90 90,34 0,54
+        "
+      />
+    </path>
+
+    <!-- Minimal Footer Signature -->
+    <text x="450" y="106" text-anchor="middle" class="mono">
+      <tspan class="accent">//</tspan> TRẦN NGỌC LINH (@binlinh06) · JAVA BACKEND &amp; DISTRIBUTED SYSTEMS
+    </text>
+  </g>
+</svg>

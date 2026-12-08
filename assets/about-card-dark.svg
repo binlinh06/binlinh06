@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="310" viewBox="0 0 420 310" fill="none">
+  <style>
+    .mono {
+      font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .hdr { font-size: 11px; font-weight: 700; fill: #00F5D4; letter-spacing: 1.5px; }
+    .node-title { font-size: 11px; font-weight: 700; fill: #E6EDF3; }
+    .node-sub { font-size: 9px; font-weight: 500; fill: #8B949E; }
+    .spec-key { font-size: 10px; font-weight: 700; fill: #38BDF8; letter-spacing: 0.8px; }
+    .spec-val { font-size: 11.5px; font-weight: 500; fill: #E6EDF3; }
+    .flow {
+      stroke-dasharray: 5 7;
+      animation: flowAnim 2.4s linear infinite;
+    }
+    .pulse {
+      animation: pulseAnim 2.2s ease-in-out infinite;
+    }
+    @keyframes flowAnim {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: -48; }
+    }
+    @keyframes pulseAnim {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <pattern id="cardGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#38BDF8" fill-opacity="0.14" />
+    </pattern>
+  </defs>
+
+  <!-- Card Container -->
+  <rect x="1" y="1" width="418" height="308" rx="12" fill="url(#cardBg)" stroke="#30363D" stroke-width="1.2" />
+  <rect x="1" y="1" width="418" height="308" rx="12" fill="url(#cardGrid)" />
+  <rect x="20" y="1" width="380" height="2.5" rx="1" fill="url(#topAccent)" />
+
+  <!-- Card Header -->
+  <text x="20" y="28" class="mono hdr">SYSTEM TOPOLOGY // TELEMETRY</text>
+  <circle cx="352" cy="24" r="3.5" fill="#10B981" class="pulse" />
+  <text x="362" y="28" class="mono" font-size="10" font-weight="700" fill="#10B981">READY</text>
+  <line x1="20" y1="40" x2="400" y2="40" stroke="#21262D" stroke-width="1" />
+
+  <!-- Architecture Mini-Diagram -->
+  <!-- Connectors -->
+  <path d="M 118 82 L 150 82" stroke="#00F5D4" stroke-width="1.6" class="flow" />
+  <path d="M 270 74 L 296 74 L 296 68 L 306 68" stroke="#38BDF8" stroke-width="1.5" class="flow" />
+  <path d="M 270 90 L 296 90 L 296 116 L 306 116" stroke="#10B981" stroke-width="1.5" class="flow" />
+
+  <!-- Node 1: Gateway / Security -->
+  <rect x="20" y="58" width="98" height="48" rx="8" fill="#161B22" stroke="#00F5D4" stroke-opacity="0.55" />
+  <text x="69" y="79" text-anchor="middle" class="mono node-title">GATEWAY</text>
+  <text x="69" y="95" text-anchor="middle" class="mono node-sub">JWT · RBAC</text>
+
+  <!-- Node 2: Core Backend -->
+  <rect x="150" y="54" width="120" height="56" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4" />
+  <text x="210" y="77" text-anchor="middle" class="mono node-title" fill="#38BDF8">SPRING BOOT 3</text>
+  <text x="210" y="94" text-anchor="middle" class="mono node-sub">Java 21 · JPA</text>
+
+  <!-- Node 3A: Async & Cache -->
+  <rect x="306" y="49" width="94" height="38" rx="7" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.5" />
+  <text x="353" y="66" text-anchor="middle" class="mono node-title" font-size="10">KAFKA + REDIS</text>
+  <text x="353" y="79" text-anchor="middle" class="mono node-sub">Events · Cache</text>
+
+  <!-- Node 3B: AI + Vector DB -->
+  <rect x="306" y="97" width="94" height="38" rx="7" fill="#161B22" stroke="#10B981" stroke-opacity="0.55" />
+  <text x="353" y="114" text-anchor="middle" class="mono node-title" font-size="10">SPRING AI</text>
+  <text x="353" y="127" text-anchor="middle" class="mono node-sub">LLM · SQL</text>
+
+  <!-- Divider -->
+  <line x1="20" y1="154" x2="400" y2="154" stroke="#21262D" stroke-width="1" />
+
+  <!-- Quick Engineering Specs -->
+  <g transform="translate(20, 174)">
+    <rect x="0" y="0" width="380" height="26" rx="6" fill="#161B22" fill-opacity="0.7" />
+    <text x="12" y="17" class="mono spec-key">LOCATION</text>
+    <text x="116" y="17" class="sans spec-val">Vietnam (GMT+7)</text>
+
+    <rect x="0" y="32" width="380" height="26" rx="6" fill="#161B22" fill-opacity="0.7" />
+    <text x="12" y="49" class="mono spec-key">FOCUS</text>
+    <text x="116" y="49" class="sans spec-val">Microservices, Kafka &amp; Clean APIs</text>
+
+    <rect x="0" y="64" width="380" height="26" rx="6" fill="#161B22" fill-opacity="0.7" />
+    <text x="12" y="81" class="mono spec-key">LEARNING</text>
+    <text x="116" y="81" class="sans spec-val">Spring AI, Microservices &amp; Resilience4j</text>
+
+    <rect x="0" y="96" width="380" height="26" rx="6" fill="#161B22" fill-opacity="0.7" />
+    <text x="12" y="113" class="mono spec-key">MINDSET</text>
+    <text x="116" y="113" class="sans spec-val">Fault-tolerant, observable &amp; maintainable</text>
+  </g>
+</svg>
