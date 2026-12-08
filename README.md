@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&color=0:0D1117,50:0E7490,100:00F5D4&text=Tr%E1%BA%A7n%20Ng%E1%BB%8Dc%20Linh&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Backend%20Developer&descSize=20&descAlignY=58&animation=fadeIn" alt="Tran Ngoc Linh - Java Backend Developer Intern" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&color=0:0D1117,50:0E7490,100:00F5D4&text=Tran%20Ngoc%20Linh&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Backend%20Developer%20Intern&descSize=20&descAlignY=58&animation=fadeIn" alt="Tran Ngoc Linh - Java Backend Developer Intern" />
 </div>
 
 <p align="center">
