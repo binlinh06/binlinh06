@@ -85,21 +85,14 @@ I am **Trần Ngọc Linh**, a **Java Backend Developer** specializing in **Java
 
 ## GitHub Analytics
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/binlinh06/binlinh06/main/profile-summary-card-output/tokyonight/0-profile-details.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/binlinh06/binlinh06/main/profile-summary-card-output/github/0-profile-details.svg" />
-    <img src="https://raw.githubusercontent.com/binlinh06/binlinh06/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="GitHub Profile Summary Details" />
-  </picture>
-</div>
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="97%" alt="GitHub Profile Details" />
+</p>
 
 <p align="center">
-  <a href="https://github.com/binlinh06">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=binlinh06&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=00F5D4&text_color=E6EDF3&ring_color=38BDF8" alt="GitHub Stats" />
-  </a>
-  <a href="https://github.com/binlinh06">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=binlinh06&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E6EDF3" alt="Most Used Languages" />
-  </a>
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="32%" alt="GitHub Stats" />
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="32%" alt="Repos Per Language" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="32%" alt="Most Commit Language" />
 </p>
 
 <p align="center">
