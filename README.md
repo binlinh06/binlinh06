@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&color=0:0D1117,50:0E7490,100:00F5D4&text=Tr%E1%BA%A7n%20Ng%E1%BB%8Dc%20Linh&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Backend%20Developer&descSize=20&descAlignY=58&animation=fadeIn" alt="Trần Ngọc Linh - Java Backend Developer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&color=0:0D1117,50:0E7490,100:00F5D4&text=Tr%E1%BA%A7n%20Ng%E1%BB%8Dc%20Linh&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Backend%20Developer&descSize=20&descAlignY=58&animation=fadeIn" alt="Tran Ngoc Linh - Java Backend Developer Intern" />
 </div>
 
 <p align="center">
@@ -22,13 +22,14 @@
 
 ## About Me
 
-I am **Trần Ngọc Linh**, a **Java Backend Developer** specializing in **Java 21**, **Spring Boot 3**, and **Microservices** architecture. I enjoy designing secure, fault-tolerant backend systems, optimizing relational databases, and integrating **Spring AI** capabilities into real-world business workflows. My goal is to craft clean, maintainable software built for reliability and scale.
+I am **Tran Ngoc Linh**, an Information Technology student at **PTIT (Posts and Telecommunications Institute of Technology)** and **Rikkei Education**, aiming for a **Java Backend Developer Intern** role. I focus on building secure, fault-tolerant backend systems with **Java 21**, **Spring Boot 3**, and **Microservices**, as well as integrating **Spring AI** into practical workflows.
 
 > *"Clean architecture, resilient systems, continuous learning."*
 
-- **Core Focus:** RESTful APIs, Microservices Architecture, JWT Security (RBAC), Event-Driven Processing, and AI Integration.
-- **Tech Stack:** Java 21, Spring Boot 3, Spring Security, Spring Data JPA, Spring AI, Apache Kafka, Redis, Resilience4j, PostgreSQL, MySQL, Docker.
-- **Currently Exploring:** Distributed system resilience patterns, Spring AI backend workflows, and performance tuning.
+- **Core Focus:** RESTful APIs, Microservices (Spring Cloud, Saga Pattern, Circuit Breaker), JWT & Refresh Token Security, Event-Driven Processing, End-to-End Testing, and AI Integration.
+- **Tech Stack:** Java 21, Spring Boot 3, Spring Security, Spring Data JPA / Hibernate, Spring Cloud (Eureka, Gateway, OpenFeign), Spring AI, Apache Kafka, Redis, Resilience4j, PostgreSQL (PgVectorStore), MySQL, Docker & Docker Compose.
+- **Currently Exploring:** AI-Driven Development (AIDD), RAG workflows with Spring AI & local LLMs (Ollama), and distributed system resilience.
+- **Languages:** Vietnamese (Native), English (Technical), Japanese (JLPT N4 in progress).
 
 ---
 
@@ -37,35 +38,37 @@ I am **Trần Ngọc Linh**, a **Java Backend Developer** specializing in **Java
 ### Backend & Microservices
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,kafka&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,kafka&theme=light" />
-  <img src="https://skillicons.dev/icons?i=java,spring,kafka&theme=dark" alt="Backend and Microservices Icons" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,hibernate,kafka,maven&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,hibernate,kafka,maven&theme=light" />
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,kafka,maven&theme=dark" alt="Backend and Microservices Icons" />
 </picture>
 
-- **Languages & Frameworks:** Java 21, Spring Boot 3, Spring Security (JWT), Spring Data JPA
-- **Distributed Architecture:** Microservices, Apache Kafka, Resilience4j (Circuit Breaker, Retry, Rate Limiter)
+- **Core & Frameworks:** Java 21, Spring Boot 3, Spring MVC, Thymeleaf, Maven
+- **Security & Data Access:** Spring Security (JWT, Refresh Token rotation, RBAC), Spring Data JPA, Hibernate, JDBC, Transactional Management
+- **Microservices & Resilience:** Spring Cloud (Eureka, API Gateway, OpenFeign), Apache Kafka (Event-Driven, Choreography Saga), Resilience4j (Circuit Breaker, Retry, Rate Limiter)
 
 ### Databases, Cache & AI
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=light" />
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=dark" alt="Databases, Cache and AI Icons" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis&theme=light" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis&theme=dark" alt="Databases, Cache and AI Icons" />
 </picture>
 
-- **Databases & Caching:** PostgreSQL, MySQL, Redis
-- **AI Integration:** Spring AI for grounded backend intelligence and structured prompt workflows
+- **Databases & Caching:** PostgreSQL, MySQL, SQLite, Redis (Cache-Aside pattern)
+- **AI Integration:** Spring AI, PgVectorStore (Vector Search & RAG workflows), Embedding Models, Local & Cloud LLMs (Ollama, OpenRouter, Gemini API)
 
-### DevOps & Tools
+### DevOps, Testing & Tools
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,linux,git,githubactions&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,linux,git,githubactions&theme=light" />
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,githubactions&theme=dark" alt="DevOps and Tools Icons" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,linux,git,githubactions,postman,idea&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,linux,git,githubactions,postman,idea&theme=light" />
+  <img src="https://skillicons.dev/icons?i=docker,linux,git,githubactions,postman,idea&theme=dark" alt="DevOps, Testing and Tools Icons" />
 </picture>
 
-- **Infrastructure & Containers:** Docker, Docker Compose, Linux
-- **Workflow & CI/CD:** Git, GitHub Actions, Automated Testing
+- **Infrastructure & Containers:** Docker, Docker Compose, Linux, Cloudinary (Media Storage)
+- **Version Control & CI/CD:** Git, GitHub, GitLab, GitHub Actions
+- **Testing & Design:** Postman (API Collections & End-to-End Integration Testing), PlantUML (System & ER Diagrams), IntelliJ IDEA
 
 ---
 
